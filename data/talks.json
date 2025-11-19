@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "The Future of AI: Beyond Foundation Models",
+    "speakers": ["Dr. Evelyn Reed"],
+    "categories": ["AI", "Machine Learning", "Future Tech"],
+    "duration": 60,
+    "description": "An in-depth look at the next wave of artificial intelligence. We'll explore how decentralized AI and specialized models are set to revolutionize industries, moving beyond the capabilities of current large-scale foundation models."
+  },
+  {
+    "id": 2,
+    "title": "Quantum Computing: From Theory to Reality",
+    "speakers": ["Dr. Kenji Tanaka"],
+    "categories": ["Quantum Computing", "Hardware", "Physics"],
+    "duration": 60,
+    "description": "This talk demystifies the complex world of quantum computing. We'll cover the latest breakthroughs in qubit stability and error correction, and discuss the roadmap to building a fault-tolerant quantum machine."
+  },
+  {
+    "id": 3,
+    "title": "Modern Web Architectures with WebAssembly",
+    "speakers": ["Maria Rodriguez", "John Smith"],
+    "categories": ["Web Development", "WASM", "Performance"],
+    "duration": 60,
+    "description": "Discover how WebAssembly (WASM) is enabling near-native performance in web applications. This session will showcase real-world examples and best practices for integrating WASM into your existing JavaScript projects."
+  },
+  {
+    "id": 4,
+    "title": "Cybersecurity in a Post-Quantum World",
+    "speakers": ["David Chen"],
+    "categories": ["Cybersecurity", "Cryptography", "Quantum Computing"],
+    "duration": 60,
+    "description": "As quantum computers emerge, today's encryption standards are at risk. Learn about the new generation of post-quantum cryptographic algorithms and how to prepare your systems for the quantum threat."
+  },
+  {
+    "id": 5,
+    "title": "Building Sustainable and Green Software",
+    "speakers": ["Aisha Bello"],
+    "categories": ["Sustainability", "Cloud", "Green Tech"],
+    "duration": 60,
+    "description": "Software has a carbon footprint. This talk introduces the principles of sustainable software engineering, offering practical strategies for designing, developing, and deploying applications with a lower environmental impact."
+  },
+  {
+    "id": 6,
+    "title": "The Ethics of AI: Bias and Fairness",
+    "speakers": ["Dr. Lena Petrova", "Sam Wilson"],
+    "categories": ["AI", "Ethics", "Society"],
+    "duration": 60,
+    "description": "A critical discussion on the ethical challenges posed by AI. We will examine sources of bias in machine learning models and explore frameworks for creating more equitable and transparent automated systems."
+  }
+]
